@@ -5,3 +5,6 @@ I started this project after I've bought an LG WebOS TV. Unfortunately, Tweetch.
 
 
 This app will always be open source and free. There are no rules, restrictions or copyrights for these sources, so you are free to do anything with them. This is my way to give back to community for using lots of open-source libs and tools for all of these years.
+
+
+I really want to finish this app before the start of Dota 2 The international 2015 tournament. Any help in testing app would be really appreciated.
